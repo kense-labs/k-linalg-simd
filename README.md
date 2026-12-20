@@ -1,6 +1,6 @@
 # k-linalg-simd
 
-K1620 · 向量化内核 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1620 · 向量化内核 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 定宽通道（2/4/8 通道）向量化算子内核，支持 ADD/MUL/FMA/DOT 分块与尾部标量收尾，检验长度一致性与通道宽度。
 
@@ -11,7 +11,7 @@ K1620 · 向量化内核 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import linalg_simd;`：
 
 ```sh
-k add kense-labs/k-linalg-simd --version "^0.1.0"
+k add kense-labs/k-linalg-simd --version "^0.1.1"
 k lock
 k audit
 ```
