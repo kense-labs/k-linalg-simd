@@ -2,7 +2,7 @@ namespace linalg_simd;
 
 import std;
 import math;
-import .internal.core;
+import .internal.linalg_simd_core;
 
 struct SimdResult {
     ok:        bool    = false,
@@ -43,7 +43,7 @@ fn apply_lanes(a: const f64[:], b: const f64[:], lanes: i64, op: i64, scale: f64
                 res.out[i] = p;
                 res.reduction += p;
             } else {
-                let v = core::lane_op(op, a[i], b[i], scale);
+                let v = linalg_simd_core::lane_op(op, a[i], b[i], scale);
                 res.out[i] = v;
                 res.reduction += v;
             }
@@ -56,7 +56,7 @@ fn apply_lanes(a: const f64[:], b: const f64[:], lanes: i64, op: i64, scale: f64
             res.out[idx] = p;
             res.reduction += p;
         } else {
-            let v = core::lane_op(op, a[idx], b[idx], scale);
+            let v = linalg_simd_core::lane_op(op, a[idx], b[idx], scale);
             res.out[idx] = v;
             res.reduction += v;
         }

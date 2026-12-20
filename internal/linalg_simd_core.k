@@ -1,4 +1,4 @@
-namespace core;
+namespace linalg_simd_core;
 
 import std;
 
